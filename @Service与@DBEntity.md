@@ -14,7 +14,7 @@
 * **@AspectMark**：aop-mark标识，详见[[AOP]]
 * **@Aspect**：aop切面类，详见[[AOP]]
 * **@AspectOrder**：aop排队，详见[[AOP]]
-## Service注解
+## @Service注解
 ```
 public @interface Service {
     String init() default ""; // 初始化方法，在系统启动的时候调用，用于初始化该Service
