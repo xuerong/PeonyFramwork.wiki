@@ -2,6 +2,7 @@
 从[[入门教程]]可以看到，注解@Service和@DBEntity是一个功能模块的最基本的构成要素，其中@Service是功能的载体，承担了功能的逻辑处理功能，@DBEntity对应数据库中的一张表，在功能模块需要进行数据存储时是必须的。
 ## Service容器
 @Service是PeonyFramwork的功能载体，是一个功能逻辑模块的基本实现。系统在启动的时候，Service容器会根据配置加载所有Service服务，被加载的Service以单例的形式存在。通过方法级的注解实现的功能，必须放在Service中才能生效，包括：
+* **@Tx**：事务
 * **@Request**：客户端消息处理
 * **@EventListener**：事件监听
 * **@NetEventListener**：网络事件监听
