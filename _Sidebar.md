@@ -1,4 +1,4 @@
-## 是打发斯蒂芬
+## 目录
 * [[home]]
 * [[简易教程]]
 * [[配置文件mmserver.properties]]
