@@ -3,11 +3,10 @@ mmserver.properties为服务器配置文件，主要提供了服务器名称，�
 | 配置名称 | 详情 |
 | ---------------- | ----------- |
 |serverName|服务器名称|
+|serverId|服务器id，在服务器集群里面，每个服务器id不同，为集群中该服务器的编号|
+|frameBean|组件配置，目前包括如下组件<br/> * dataSourceFactory：数据源 <br/>* dataAccessor：数据连接组件 <br/> * cacheCenter：缓存组件|
 
-serverName
-# 服务器 id
-serverId=1
-#################################### framework bean #######################################
+
 
 frameBean.dataSourceFactory=com.peony.engine.framework.data.persistence.ds.impl.DefaultDataSourceFactory
 frameBean.dataAccessor=com.peony.engine.framework.data.persistence.dao.impl.DefaultDataAccessor
