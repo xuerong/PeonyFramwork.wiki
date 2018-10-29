@@ -4,14 +4,8 @@ mmserver.properties为服务器配置文件，主要提供了服务器名称，�
 | ---------------- | ----------- |
 |serverName|服务器名称|
 |serverId|服务器id，在服务器集群里面，每个服务器id不同，为集群中该服务器的编号|
-|frameBean|组件配置，目前包括如下组件<br/> * dataSourceFactory：数据源 <br/>* dataAccessor：数据连接组件 <br/> * cacheCenter：缓存组件|
-
-
-
-frameBean.dataSourceFactory=com.peony.engine.framework.data.persistence.ds.impl.DefaultDataSourceFactory
-frameBean.dataAccessor=com.peony.engine.framework.data.persistence.dao.impl.DefaultDataAccessor
-
-frameBean.cacheCenter=com.peony.engine.framework.data.cache.LRUMapCacheCenter
+|frameBean|组件配置，目前包括如下组件<br/> **dataSourceFactory**：数据源 <br/>**dataAccessor**：数据连接组件 <br/> **cacheCenter**：缓存组件|
+|entrance|网络入口配置<br/>网络入口配置的结构为`entrance.入口名称.[port\|class]`，其中入口名称定义一个唯一的入口标识，port为入口端口号，class为入口处理类，该类必须继承自`com.peony.engine.framework.net.entrance.Entrance`<br/>系统已经定义的入口包括：<br/>* netEvent：网络事件入口，即不同服务器之间远程调用的入口，tcp协议 <br/> * request：客户端请求入口，自定义协议<br/> * mainRequest：主服务器入口，tcp协议【待优化】<br/> * gm：gm系统入口，http协议 <br/> * stat：统计入口，http协议 <br/> * api：对外api入口，http协议 <br/> * deploy：部署系统的入口，http协议|
 
 #################################### entrance #######################################
 #入口entrance网络事件netEvent客户端请求request
