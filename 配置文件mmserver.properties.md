@@ -17,3 +17,6 @@ mmserver.properties为服务器配置文件，主要提供了服务器名称，�
 ### 配置的读取
 通过com.peony.engine.framework.tool.helper.ConfigHelper读取mmserver.properties下的配置
 * 读取单个配置
+`ConfigHelper.getxxx(String key);`
+* 读取多个配置
+`Map<String, String> mainServerMap = ConfigHelper.getMap(String key);`
