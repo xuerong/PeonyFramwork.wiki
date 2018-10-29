@@ -8,7 +8,7 @@
 * **@NetEventListener**：网络事件监听，详见[[网络事件与远程调用]]
 * **@Updatable**：更新器，定时器，详见[[定时器Updatable]]
 * **@Remotable**：远程调用，详见[[网络事件与远程调用]]
-* **@Gm**：gm，详见[[gggggm服务]]
+* **@Gm**：gm，详见[[gm服务]]
 * **@Monitor**：监控，详见[[监控工具]]
 * **@Statistics**：统计，详见[[统计工具]]
 * **@AspectMark**：aop-mark标识，详见[[AOP]]
