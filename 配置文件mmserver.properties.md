@@ -11,7 +11,7 @@ mmserver.properties为服务器配置文件，主要提供了服务器名称，�
 |databasetable|数据库表自动创建的一些配置，针对添加`@DBEntity`注解的数据库实体类<br/>**createIfNotExist**：没有则创建<br/>**addIfAbsent**：缺少字段则添加<br/>**modifyIfTypeDifferent**：类型不同则修改：包括编码格式<br/>**deleteIfMore**：多出字段则删除|
 |appPackage|应用的包，配置于此的包，会被系统容器检测并加载，除此之外，系统容器默认会加载`com.peony`包下的所有内容|
 |syncUpdate.cycle|同步update的周期，即注解`@Updatable`的`isAsynchronous`参数设置为false时，对应方法的执行周期|
-|maximumWeightedCapacity|系统默认使用的缓存是`com.peony.engine.framework.data.cache.LRUMapCacheCenter`，maximumWeightedCapacity配置了该缓存的容量（对象个数，而不是缓存大小）|
+|cacheCapacity|系统默认使用的缓存是`com.peony.engine.framework.data.cache.LRUMapCacheCenter`，cacheCapacity配置了该缓存的容量（对象个数，而不是缓存大小）|
 |server.is.test|是否是测试服【待优化】|
 
 ### 配置的读取
