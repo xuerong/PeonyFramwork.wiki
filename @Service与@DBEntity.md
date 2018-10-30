@@ -34,15 +34,16 @@ public @interface DBEntity {
     int tableNum() default 1; // 分表时，表的数量
 }
 ```
-对于分表的表，需要有如下限制：
+**对于分表的表，需要有如下限制：**
 1. 必须有主键，且分表依据为第一个主键
 2. 查询的条件，第一个条件必须是分表的主键
 
-一个DBEntity类对应数据库中的一个表，且具有以下特点：
+**一个DBEntity类对应数据库中的一个表，且具有以下特点：**
 1. DBEntity类必须继承Serializable接口
 2. 至少有一个主键
 3. 在系统启动时，数据库中的表会根据DBEntity类自动创建或修改，具体规则可在配置文件中配置，详见[[配置文件mmserver.properties]]中的databasetable
 4. 可对字段添加@Column注解，设置字段在表中的名字，如果字段是String类型，可通过@Column注解设置在表中的格式
+## @Column注解
 ```
 public @interface Column {
     String name() default ""; // 默认使用字段名
