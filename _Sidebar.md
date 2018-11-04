@@ -1,6 +1,7 @@
 ## 目录
 * [[home]]
 * [[入门教程]]
+* [[框架结构图]]
 * [[@Service与@DBEntity]]
 * [[配置文件mmserver.properties]]
 * [[系统组件与使用]]
