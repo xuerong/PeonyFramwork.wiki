@@ -28,9 +28,9 @@ public @interface Aspect {
 1. mark对应后面切点注解`@AspectMark`中的mark，当添加AspectMark的方法，其mark数组中存在对应Aspect中的mark时，将执行该切面，添加该AspectMark的类，其所有的方法都将执行该切面
 2. annotation表示所有添加该注解的方法都将执行该切面，添加该注解的类的所有的方法都将执行该切面
 3. pkg表示，在pkg对应的包下的所有类的所有方法都将执行该切面。
-<br/>
+
 **注解@AspectMark提供一个参数可用来通过mark数组定义切点：**<br>
-<br/>
+
 ```
 public @interface AspectMark {
     String[] mark();
