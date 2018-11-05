@@ -10,6 +10,7 @@ public void before(Object object,Class<?> cls, Method method, Object[] params);
 public void after(Object object,Class<?> cls, Method method, Object[] params, Object result);
 ```
 **五个参数分别为：**
+<br/>
 1. object：对应的Service的实例。
 2. cls：对应的Service类（注意，object一般会是Service的代理类的实例，即object.getClass获取的不是cls）。
 3. method：所执行的方法。
@@ -17,6 +18,7 @@ public void after(Object object,Class<?> cls, Method method, Object[] params, Ob
 5. result：方法的返回值。
 <br/>
 **切面与切点的关系有三种对应方式，分别对应@Aspect中的三个参数：**
+<br/>
 ```
 public @interface Aspect {
     String[] mark() default {};
@@ -29,12 +31,13 @@ public @interface Aspect {
 3. pkg表示，在pkg对应的包下的所有类的所有方法都将执行该切面。
 <br/>
 **注解@AspectMark提供一个参数可用来通过mark数组定义切点：**<br>
+<br/>
 ```
 public @interface AspectMark {
     String[] mark();
 }
 ```
-通过在切面类上面添加注解`@AspectOrder`类声明该切面的优先级，`AspectOrder`提供一个参数value来定义切面执行优先级：<br>
+通过在切面类上面添加注解`@AspectOrder`类声明该切面的优先级，`AspectOrder`提供一个参数value来定义切面执行优先级：<br />
 ```
 public @interface AspectOrder {
     int value();
