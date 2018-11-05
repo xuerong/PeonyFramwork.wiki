@@ -35,7 +35,7 @@ public @interface AspectMark {
 }
 ```
 通过在切面类上面添加注解`@AspectOrder`类声明该切面的优先级，`AspectOrder`提供一个参数value来定义切面执行优先级：<br>
-```java
+```
 public @interface AspectOrder {
     int value();
 }
@@ -44,7 +44,7 @@ public @interface AspectOrder {
 
 ## Aop扩展 
 BeanHelp提供一个实例化方法：<br>
-```java
+```
 public static <T>T newAopInstance(Class<T> cls);
 ```
 通过该实例化方法实例化一个对象，其中的方法将拥有Aop功能。注意：该类必须要在配置文件定义的appPackage中。<br>
