@@ -16,9 +16,8 @@ public void after(Object object,Class<?> cls, Method method, Object[] params, Ob
 3. method：所执行的方法。
 4. params：方法的参数。
 5. result：方法的返回值。
-<br/>
-**切面与切点的关系有三种对应方式，分别对应@Aspect中的三个参数**
-<br/>
+
+**切面与切点的关系有三种对应方式，分别对应@Aspect中的三个参数:**<br/>
 ```
 public @interface Aspect {
     String[] mark() default {};
