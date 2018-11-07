@@ -23,6 +23,7 @@ public @interface Gm {
     }
 ```
 ## GM的展示和使用
-GM服务通过网页的方式展示，系统默认有一个GM服务的http入口entrance，参考配置文件mmserver.properties中的entrance的gm。在服务器启动后，可以通过浏览器来查看统计数据：http://localhost:8101/gm。
+GM服务通过网页的方式展示，系统默认有一个GM服务的http入口entrance，参考配置文件mmserver.properties中的entrance的gm。在服务器启动后，可以通过浏览器来查看统计数据：http://localhost:8101/gm。<br/>
+如图所示：
 [[images/gm.jpg]]
 
